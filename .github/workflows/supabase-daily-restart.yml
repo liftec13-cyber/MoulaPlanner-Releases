@@ -34,7 +34,7 @@
           "name": "Check or restart the existing Moulaplanner project once",
           "env": {
             "SUPABASE_RESTART_TOKEN": "${{ secrets.SUPABASE_RESTART_TOKEN }}",
-            "SUPABASE_DAILY_RESTART_ENABLED": "false",
+            "SUPABASE_DAILY_RESTART_ENABLED": "${{ vars.SUPABASE_DAILY_RESTART_ENABLED || 'true' }}",
             "GH_READ_TOKEN": "${{ github.token }}"
           },
           "shell": "bash",
